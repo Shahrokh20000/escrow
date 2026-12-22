@@ -1,4 +1,6 @@
-﻿# Rift Escrow Protocol
+# Rift Escrow Protocol
+
+> ✨ **Looking for the live, verified X1 EcoChain edition?** See **[Shahrokh20000/x1-escrow](https://github.com/Shahrokh20000/x1-escrow)** and try the live dApp at **[escrow.riftprotocol.xyz](https://escrow.riftprotocol.xyz)**.
 
 > 🚧 **Status: Under Active Development (WIP)**  
 > This protocol is actively being built and hardened for the Seismic Network (`Solidity 0.8.34`, `via-IR`, inline assembly optimization). Cross-contract deployer hooks, fee-settlement wiring, shielded state migration (`suint` / `sbytes`), and the automated Foundry test suite are still in progress — **unaudited and not intended for production funds**.
